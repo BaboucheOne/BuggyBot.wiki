@@ -58,4 +58,4 @@ Don't forget to call the base constructor with the schedule_method. Lastly, make
 
 
 ## How to register a task
-To register a new task, go to bot/config/context/development_context.py and bot/config/context/production_context.py. Locate the method _instantiate_tasks. Simply add your new task here. The base class will automatically register and schedule each task.
+To register a new task, go to `bot/config/context/development_context.py` and `bot/config/context/production_context.py`. Locate the method _instantiate_tasks. Simply add your new task here. The base class will automatically register and schedule each task.
