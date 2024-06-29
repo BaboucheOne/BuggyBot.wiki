@@ -11,7 +11,7 @@ Abstract class for creating a task.
 def __init__(self, schedule_method: Callable):
     self.__schedule_method = schedule_method
 ```
-The `schedule_method` s the function that determines when the task needs to run. For example:
+The `schedule_method` is the function that determines when the task needs to run. For example:
 ```py
 import schedule
 schedule.every().day.at("00:00").do # This task runs every day at midnight.
