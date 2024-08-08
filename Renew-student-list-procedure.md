@@ -6,7 +6,8 @@ This command allows the user to clear students who are no longer enrolled in the
 
 ## When to Use It
 
-Use this command when the department provides a new list of students during the summer. Execute this command 2 days before the integration invitations are sent.
+Use this command when the department provides a new list of students during the summer.
+Execute this command some days **before** the integration invitations are sent.
 
 ## How to Use It
 
