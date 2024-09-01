@@ -11,14 +11,14 @@ This command allows the user to clear students who are no longer enrolled in the
 
 ## How to Use It
 
-:warning: The student database will be wiped. No backup is **provided**.
+:warning: The student database will be wiped. **No** backup is provided.
 
 1. Reboot the bot to clear all cached repositories.
 2. Use the command:
     ```commandline
     python tools/renew_students_list.py tools/FILENAME.xlsx
     ```
-3. Press `y` to acknowledge the risks.
+3. Press `y` to acknowledge the risk.
 4. Wait for the command to finish.
 
 ---
