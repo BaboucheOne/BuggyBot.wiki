@@ -31,7 +31,7 @@ The task checks if your new feature does not break the docker's image generation
 ### How to comply the requirement
 You need to build a local docker image. You can see [readme](https://github.com/BaboucheOne/BuggyBot/blob/main/README.md) for more details.
 
-#Continuous integration
+# Continuous Deployement
 ## Build & Push Docker Image Task
 This task is here to push to [docker hub repository](https://hub.docker.com/repository/docker/baboucheone/buggybot/general) as lastest tag when a new feature is ready on main.
 
